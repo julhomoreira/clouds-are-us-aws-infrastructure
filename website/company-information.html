@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Company information for Clouds-Are-Us, a fictional cloud computing consultancy. Academic demonstration project.">
+    <title>Company Information | Clouds-Are-Us</title>
+    <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Header and main navigation (links point back to the homepage sections) -->
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a href="index.html" class="brand">
+                <img src="assets/images/logo.svg" alt="" width="36" height="36">
+                <span>Clouds-Are-Us</span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="index.html#cloud-solutions">Cloud Solutions</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <!-- Page introduction -->
+        <section class="page-hero">
+            <div class="container">
+                <p class="eyebrow">Company Information</p>
+                <h1>Clouds-Are-Us Company Profile</h1>
+                <p class="lead">An overview of our company, our mission and vision, the cloud services we provide and the AWS technologies we use.</p>
+            </div>
+        </section>
+
+        <!-- Company overview -->
+        <section class="section section-light" aria-labelledby="overview-title">
+            <div class="container narrow">
+                <h2 id="overview-title">Company Overview</h2>
+                <p>Clouds-Are-Us is a fictional IT consultancy specialising in cloud computing solutions. It was created as a demonstration company for the Cloud Services CA1 assessment at CCT College Dublin.</p>
+                <p>The company supports organisations as they modernise their IT infrastructure. Its consultants focus on cloud migration, infrastructure modernisation, security, scalability, cost optimisation and business continuity.</p>
+            </div>
+        </section>
+
+        <!-- Mission and vision -->
+        <section class="section section-muted" aria-labelledby="mission-title">
+            <div class="container">
+                <h2 id="mission-title" class="center-title">Mission and Vision</h2>
+                <div class="card-grid">
+                    <article class="card">
+                        <h3>Mission</h3>
+                        <p>To help businesses adopt cloud technology in a way that is secure, scalable and cost-effective, so that they can focus on their core activities.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Vision</h3>
+                        <p>To be a trusted cloud consultancy whose designs are known for reliability, clarity and measurable value for every client.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main cloud services -->
+        <section class="section section-light" aria-labelledby="services-info-title">
+            <div class="container narrow">
+                <h2 id="services-info-title">Main Cloud Services</h2>
+                <ul class="styled-list">
+                    <li><strong>Cloud migration:</strong> planning and carrying out the move of applications and data to the cloud.</li>
+                    <li><strong>Cloud infrastructure:</strong> designing and deploying networks, compute and storage resources.</li>
+                    <li><strong>Cloud security:</strong> identity management, encryption, monitoring and access control.</li>
+                    <li><strong>Cloud storage and backup:</strong> durable storage and recovery strategies.</li>
+                    <li><strong>High availability:</strong> architectures that keep services running through failures.</li>
+                    <li><strong>Cloud consulting:</strong> strategy, governance and best-practice advice.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Benefits of cloud computing -->
+        <section class="section section-muted" aria-labelledby="benefits-title">
+            <div class="container narrow">
+                <h2 id="benefits-title">Benefits of Cloud Computing</h2>
+                <ul class="styled-list">
+                    <li><strong>Scalability:</strong> resources can be increased or reduced as demand changes.</li>
+                    <li><strong>Cost flexibility:</strong> organisations pay for the resources they use rather than investing in fixed hardware.</li>
+                    <li><strong>Reliability:</strong> providers operate geographically distributed infrastructure designed for high availability.</li>
+                    <li><strong>Security:</strong> providers offer a broad range of security controls, which customers configure to suit their needs.</li>
+                    <li><strong>Speed of deployment:</strong> new environments can be provisioned in minutes rather than weeks.</li>
+                    <li><strong>Global reach:</strong> applications can be deployed close to users in different regions.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- AWS technologies used -->
+        <section class="section section-light" aria-labelledby="aws-tech-title">
+            <div class="container narrow">
+                <h2 id="aws-tech-title">AWS Technologies Used</h2>
+                <p>Clouds-Are-Us designs its solutions on Amazon Web Services. The main services referenced in our proposals are:</p>
+                <ul class="styled-list">
+                    <li><strong>Amazon EC2:</strong> resizable virtual servers for application hosting.</li>
+                    <li><strong>Amazon S3:</strong> object storage for backups, archives and static content.</li>
+                    <li><strong>Amazon VPC:</strong> isolated virtual networks with control over IP ranges, subnets and routing.</li>
+                    <li><strong>Elastic Load Balancing:</strong> distribution of incoming traffic across multiple targets.</li>
+                    <li><strong>Amazon EC2 Auto Scaling:</strong> automatic adjustment of EC2 capacity to match demand.</li>
+                </ul>
+            </div>
+        </section>
+
+        <div class="container back-link">
+            <a class="btn btn-dark" href="index.html">Back to Homepage</a>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Clouds-Are-Us. Academic demonstration project.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

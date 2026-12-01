@@ -1,0 +1,16 @@
+# Credentials and private keys
+*.pem
+*.ppk
+*.key
+*.p12
+*.pfx
+.env
+.env.*
+.aws/
+perm-ubuntu/
+# Local and academic files
+*.docx
+!docs/AWS_Cloud_Infrastructure_Technical_Report.docx
+*.zip
+.DS_Store
+Thumbs.db
