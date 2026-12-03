@@ -1,3 +1,4 @@
+
 # Credentials and private keys
 *.pem
 *.ppk
@@ -8,9 +9,22 @@
 .env.*
 .aws/
 perm-ubuntu/
+
 # Local and academic files
+*.doc
 *.docx
-!docs/AWS_Cloud_Infrastructure_Technical_Report.docx
+*.pdf
+!docs/AWS_Cloud_Infrastructure_Portfolio_Report.pdf
 *.zip
+*.rar
+*.7z
+
+# Operating system files
 .DS_Store
 Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+~$*

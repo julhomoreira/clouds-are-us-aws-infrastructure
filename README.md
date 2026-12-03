@@ -42,6 +42,7 @@ The included static website uses HTML, CSS and JavaScript. The labs represent se
 
 See [Architecture Diagrams](docs/architecture.md) for simplified representations of the documented labs.
 
+
 ## Repository Structure
 
 ```text
@@ -51,7 +52,7 @@ clouds-are-us-aws-infrastructure/
 ├── .gitattributes
 ├── docs/
 │   ├── architecture.md
-│   └── AWS_Cloud_Infrastructure_Technical_Report.docx
+│   └── AWS_Cloud_Infrastructure_Portfolio_Report.pdf
 └── website/
     ├── assets/
     ├── index.html
@@ -73,13 +74,15 @@ Visit `http://localhost:8000`.
 
 This previews the static website only; it does not provision AWS resources.
 
+
 ## Technical Report
 
-[Download the Full Technical Report (Word)](docs/AWS_Cloud_Infrastructure_Technical_Report.docx)
+[View or Download the Full Technical Report (PDF)](docs/AWS_Cloud_Infrastructure_Portfolio_Report.pdf)
 
-The report includes the original technical documentation, implementation details, screenshots, testing evidence, results, technical discussions and academic references.
+The portfolio report includes 23 pages and 36 screenshots documenting AWS implementations, configuration details, testing evidence, results, technical discussions and academic references.
 
-The student identification number has been removed for privacy.
+This public portfolio edition has been reviewed and redacted to protect personal information and sensitive cloud infrastructure identifiers while preserving the original technical content and practical evidence.
+
 
 ## Security and Limitations
 
@@ -87,7 +90,9 @@ The student identification number has been removed for privacy.
 - Public S3 website access was used for the static hosting exercise; production deployments require a separate security review.
 - CPU-driven scale-out and live RAID disk-failure recovery were not demonstrated.
 - Hybrid cloud technologies were researched, not deployed.
-- AWS credentials and private keys are excluded from this repository.
+- AWS credentials and private keys must not be committed to this repository.
+- Selected personal information and sensitive infrastructure identifiers have been redacted from the public portfolio report.
+- The original academic report is maintained separately and is not included in the current repository files.
 - AWS resources may no longer be active.
 - This repository is an academic learning portfolio, not an automated infrastructure deployment.
 
